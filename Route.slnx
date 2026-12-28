@@ -1,8 +1,14 @@
 <Solution>
+  <Project Path="Advanced session 1/Advanced session 1.csproj" />
+  <Project Path="Advanced session 2/Advanced session 2.csproj" />
   <Project Path="OOP session 1/OOP session 1.csproj" Id="8a567ba8-8057-4673-a3af-869b5125b34b" />
   <Project Path="OOP session 2/OOP session 2.csproj" Id="f723732c-d72f-4b9c-a863-30b71d8099f2" />
+  <Project Path="OOP session 4/OOP session 4.csproj" />
+  <Project Path="OOP session 5/OOP session 5.csproj" />
+  <Project Path="OOPsession 3/OOPsession 3.csproj" />
   <Project Path="sesion 2/sesion 2.csproj" Id="7ce6cda2-aa7d-4b92-843c-963c3b041e8d" />
   <Project Path="sesion 3/sesion 5.csproj" />
   <Project Path="session 4/session 4.csproj" Id="812c08d8-70a1-4c3c-9413-3f3b794b259c" />
+  <Project Path="task OOP session 4/task OOP session 4.csproj" />
   <Project Path="true session 3/true session 3.csproj" Id="f34eb1b2-41de-4974-b9cf-14216ed9ad95" />
 </Solution>
